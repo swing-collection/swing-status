@@ -1,5 +1,5 @@
 # Use an official Python runtime as a parent image
-FROM python:3.16.0a2-slim
+FROM python:3.16.0a3-slim
 
 # Set the working directory in the container
 WORKDIR /app
